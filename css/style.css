@@ -1,0 +1,697 @@
+:root {
+    --rosa: #ea9db5;
+    --forte: #a93a63;
+    --preto: #2b2a2c;
+    --claro: #fff7f9;
+    --suave: #fbe3ea;
+    --vinho: #4a1f31
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px
+}
+
+body {
+    font: 17px/1.65 'Nunito Sans', sans-serif;
+    background: var(--claro);
+    color: var(--preto)
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: Montserrat, sans-serif;
+    line-height: 1.2
+}
+
+h1 {
+    font-size: clamp(2.2rem, 5.5vw, 3.8rem);
+    font-weight: 800
+}
+
+h2 {
+    font-size: 2rem
+}
+
+img {
+    max-width: 100%;
+    display: block
+}
+
+a {
+    color: inherit;
+    cursor: pointer
+}
+
+:focus-visible {
+    outline: 3px solid var(--forte);
+    outline-offset: 3px
+}
+
+[hidden] {
+    display: none !important
+}
+
+body>header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 5%;
+    background: #fff;
+    box-shadow: 0 4px 20px #a93a6322
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px
+}
+
+.logo .simbolo {
+    height: 64px
+}
+
+.logo .nomelogo {
+    height: 40px
+}
+
+.selo {
+    display: block;
+    background: #fff;
+    border-radius: 24px;
+    padding: 18px;
+    max-width: 220px
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    align-items: center
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 700
+}
+
+#menu {
+    display: none;
+    font-size: 1.6rem;
+    background: none;
+    border: 0
+}
+
+.btn {
+    display: inline-block;
+    text-align: center;
+    background: var(--forte);
+    color: #fff;
+    border: 2px solid var(--forte);
+    border-radius: 30px;
+    padding: 10px 22px;
+    font: 700 1rem 'Nunito Sans', sans-serif;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .25s
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px #a93a6355
+}
+
+.alt {
+    background: #fff;
+    color: var(--forte)
+}
+
+.claro {
+    background: #fff;
+    border-color: #fff;
+    color: var(--vinho)
+}
+
+.vazado {
+    background: transparent;
+    color: #fff
+}
+
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px
+}
+
+section {
+    padding: 70px 5%
+}
+
+.rosa,
+#galeria {
+    background: var(--suave)
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background: radial-gradient(circle at 85% 30%, #f6c3d3, var(--claro) 60%)
+}
+
+.hero img {
+    width: min(100%, 430px);
+    justify-self: center;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    object-fit: contain;
+    background: #fff;
+    border: 14px solid #fff;
+    box-shadow: 0 25px 60px #a93a6340
+}
+
+.nome {
+    color: var(--forte);
+    font-weight: 700;
+    font-size: 1.3rem
+}
+
+.centro {
+    text-align: center
+}
+
+.servico {
+    display: grid;
+    grid-template-columns: minmax(240px, 1fr) 2.4fr;
+    max-width: 1100px;
+    margin: 28px auto 0;
+    background: #fff;
+    border-radius: 32px;
+    overflow: hidden;
+    box-shadow: 0 25px 55px #a93a6333
+}
+
+.servico aside {
+    background: linear-gradient(160deg, var(--forte), var(--vinho));
+    color: #fff;
+    padding: 36px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 16px
+}
+
+.servico aside img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 50%;
+    padding: 14px
+}
+
+.servico h3 {
+    font-size: 1.5rem
+}
+
+.servico>div {
+    padding: 28px
+}
+
+.servico ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 12px
+}
+
+.servico li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 100%;
+    padding: 12px 14px;
+    border: 1px solid #f4cddb;
+    border-radius: 18px;
+    text-decoration: none;
+    transition: .2s
+}
+
+.servico li a:hover {
+    background: var(--suave);
+    border-color: var(--forte);
+    transform: translateY(-3px)
+}
+
+.servico svg {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border-radius: 50%;
+    background: var(--suave);
+    color: var(--forte)
+}
+
+.servico li span {
+    display: grid;
+    line-height: 1.35;
+    flex: 1
+}
+
+.servico small {
+    color: #6d6469
+}
+
+.servico em {
+    font-style: normal;
+    font-size: 1.6rem;
+    color: var(--forte)
+}
+
+.servico ul+p {
+    margin-top: 18px;
+    text-align: center;
+    color: var(--forte)
+}
+
+form#planner,
+#resultado {
+    background: #fff;
+    border-radius: 28px;
+    padding: clamp(18px, 4vw, 36px);
+    margin-top: 24px;
+    box-shadow: 0 20px 50px #a93a6330;
+    border-top: 8px solid var(--forte)
+}
+
+.passos {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 28px;
+    counter-reset: p
+}
+
+.passos li {
+    flex: 1;
+    counter-increment: p;
+    border-bottom: 5px solid var(--suave);
+    padding-bottom: 8px;
+    font-weight: 700;
+    font-size: .9rem
+}
+
+.passos li::before {
+    content: counter(p);
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--suave);
+    margin-bottom: 4px
+}
+
+.passos .feito {
+    border-color: var(--forte)
+}
+
+.passos .feito::before {
+    background: var(--forte);
+    color: #fff
+}
+
+fieldset {
+    border: 0;
+    margin-bottom: 16px;
+    min-width: 0;
+    background: var(--claro);
+    border-radius: 18px;
+    padding: 16px
+}
+
+legend {
+    float: left;
+    width: 100%;
+    font: 800 1.05rem Montserrat, sans-serif;
+    margin-bottom: 10px
+}
+
+.op,
+.cortes {
+    clear: both
+}
+
+.op {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px
+}
+
+.op label {
+    background: #fff;
+    border: 2px solid #f1c3d2;
+    border-radius: 24px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: .2s
+}
+
+.op label:hover {
+    border-color: var(--forte)
+}
+
+.op label:has(:checked) {
+    background: var(--forte);
+    border-color: var(--forte);
+    color: #fff
+}
+
+.op input {
+    accent-color: #fff
+}
+
+.cortes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px
+}
+
+.corte {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+    background: #fff;
+    border: 2px solid #f1c3d2;
+    border-radius: 20px;
+    padding: 12px;
+    cursor: pointer;
+    line-height: 1.4;
+    transition: .2s
+}
+
+.corte:hover {
+    transform: translateY(-4px)
+}
+
+.corte:has(:checked) {
+    border-color: var(--forte);
+    background: var(--suave);
+    box-shadow: 0 0 0 3px var(--forte)
+}
+
+.corte input {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    accent-color: var(--forte)
+}
+
+.corte small {
+    color: var(--forte);
+    font-weight: 700
+}
+
+.desenho {
+    width: 100%;
+    height: 130px;
+    background: var(--suave);
+    border-radius: 14px
+}
+
+.duvida {
+    display: grid;
+    place-items: center;
+    font: 800 3rem Montserrat;
+    color: var(--forte)
+}
+
+.erro {
+    color: var(--forte);
+    font-weight: 700
+}
+
+.topo {
+    display: flex;
+    align-items: center;
+    gap: 18px
+}
+
+.topo .desenho {
+    width: 120px
+}
+
+.resumo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 18px 0
+}
+
+.resumo span {
+    background: var(--suave);
+    border-radius: 14px;
+    padding: 5px 12px;
+    font-size: .9rem
+}
+
+.blocos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-bottom: 18px
+}
+
+.bloco {
+    background: var(--claro);
+    border-left: 5px solid var(--rosa);
+    border-radius: 14px;
+    padding: 16px
+}
+
+.bloco h3 {
+    color: var(--forte);
+    font-size: 1.05rem;
+    margin-bottom: 6px
+}
+
+.carrossel {
+    overflow: clip;
+    margin-top: 24px
+}
+
+.trilho {
+    display: flex;
+    gap: 16px;
+    width: max-content
+}
+
+.trilho button {
+    border: 0;
+    padding: 0;
+    background: none;
+    cursor: zoom-in
+}
+
+.trilho img {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px
+}
+
+dialog {
+    margin: auto;
+    border: 0;
+    border-radius: 16px;
+    padding: 12px;
+    max-width: 92vw
+}
+
+dialog img {
+    max-height: 78vh;
+    margin-top: 8px
+}
+
+dialog::backdrop {
+    background: #000c
+}
+
+.painel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    background: linear-gradient(135deg, var(--forte), var(--vinho));
+    color: #fff;
+    border-radius: 32px;
+    padding: clamp(24px, 5vw, 56px);
+    box-shadow: 0 25px 50px #4a1f3155
+}
+
+#info {
+    background: #fff;
+    color: var(--preto);
+    border-radius: 22px;
+    padding: 24px;
+    display: grid;
+    gap: 10px
+}
+
+.semana {
+    display: flex;
+    gap: 4px
+}
+
+.semana span {
+    flex: 1;
+    text-align: center;
+    border-radius: 10px;
+    padding: 8px 0;
+    font-size: .8rem;
+    background: #eee
+}
+
+.semana .on {
+    background: var(--forte);
+    color: #fff;
+    font-weight: 700
+}
+
+.hora {
+    font: 800 1.9rem Montserrat;
+    color: var(--forte)
+}
+
+footer {
+    background: var(--preto);
+    color: #eee;
+    padding: 50px 5% 90px;
+    border-top: 8px solid var(--rosa)
+}
+
+.colunas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px
+}
+
+footer h3 {
+    color: var(--rosa);
+    font-size: 1rem;
+    margin-bottom: 10px
+}
+
+footer a:not(.logo) {
+    display: block;
+    text-decoration: none
+}
+
+footer a:hover {
+    color: var(--rosa)
+}
+
+footer p {
+    margin-top: 8px
+}
+
+footer small {
+    display: block;
+    border-top: 1px solid #fff3;
+    padding-top: 18px
+}
+
+.flutua {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 6;
+    background: #0b6e3f;
+    border-color: #fff
+}
+
+@media(max-width:800px) {
+    .servico {
+        grid-template-columns: 1fr
+    }
+
+    .servico>div {
+        padding: 18px
+    }
+}
+
+@media(max-width:600px) {
+    .logo .simbolo {
+        height: 50px
+    }
+
+    .logo .nomelogo {
+        height: 32px
+    }
+}
+
+@media(max-width:1100px) {
+    #menu {
+        display: block
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        padding: 20px;
+        background: #fff
+    }
+
+    nav.aberto {
+        display: flex
+    }
+}
+
+@media(max-width:900px) {
+
+    .hero,
+    .painel {
+        grid-template-columns: 1fr;
+        padding-top: 36px
+    }
+
+    .trilho img {
+        width: 70vw;
+        max-width: 300px;
+        height: 360px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    * {
+        transition: none !important
+    }
+
+    html {
+        scroll-behavior: auto
+    }
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Centro Estético de Beleza Marlene Martins | Cabelos e sobrancelhas em Janaúba</title>
+    <meta name="description"
+        content="Salão em Janaúba-MG: corte, escova, alisamentos, luzes, hidratação e sobrancelhas. Planeje seu corte e agende pelo WhatsApp.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/icons/favicon.png">
+</head>
+
+<body>
+    <header><a class="logo" href="#inicio" aria-label="Centro Estético de Beleza, início"><img class="simbolo"
+                src="assets/images/logo/logo2-simbolo.png" alt=""><img class="nomelogo"
+                src="assets/images/logo/logo2-nome.png" alt="Centro Estético de Beleza"></a>
+        <button id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <nav><a href="#inicio">Início</a><a href="#planejar">Planeje seu corte</a><a href="#servicos">Serviços</a><a
+                href="#galeria">Galeria</a><a href="#contato">Contato</a><a class="btn"
+                data-wa="Olá! Gostaria de agendar um horário.">Agendar</a></nav>
+    </header>
+    <main>
+        <section id="inicio" class="hero">
+            <div>
+                <p class="nome">Marlene Martins</p>
+                <h1>Seu cabelo cuidado de perto</h1>
+                <p>Cortes, alisamentos, luzes, tratamentos e sobrancelhas em Janaúba.</p>
+                <p class="acoes"><a class="btn" data-wa="Olá! Gostaria de agendar um horário.">Agende pelo
+                        WhatsApp</a><a class="btn alt" href="#planejar">Planeje seu corte</a><a class="btn alt"
+                        href="#servicos">Conheça nossos serviços</a></p>
+            </div>
+            <img src="assets/images/banner/home.jpg" alt="Ilustração de cabelos e folhas em tons de rosa">
+        </section>
+        <section id="planejar" class="rosa">
+            <h2>Planeje seu corte</h2>
+            <p>Conte como é o seu cabelo e receba um roteiro para conversar no salão.</p>
+            <form id="planner" novalidate></form>
+            <div id="resultado" hidden aria-live="polite"></div>
+        </section>
+        <section id="servicos">
+            <h2 class="centro">Nossos serviços</h2>
+            <div id="listaServicos"></div>
+        </section>
+        <section id="galeria">
+            <h2>Trabalhos do salão</h2>
+            <div class="carrossel" tabindex="0">
+                <div class="trilho"></div>
+            </div>
+            <p class="acoes"><button class="btn alt" id="ant" aria-label="Foto anterior">‹</button><button
+                    class="btn alt" id="prox" aria-label="Próxima foto">›</button></p>
+            <dialog id="zoom">
+                <form method="dialog"><button class="btn">Fechar</button></form><img alt="Foto ampliada">
+            </dialog>
+        </section>
+        <section id="contato">
+            <div class="painel">
+                <div>
+                    <h2>Venha nos visitar</h2>
+                    <p>Chame no WhatsApp e escolha o melhor horário para você.</p>
+                    <p class="acoes"><a class="btn claro" data-wa="Olá! Gostaria de agendar um horário.">Agendar pelo
+                            WhatsApp</a><a class="btn claro vazado" data-ig>Instagram</a></p>
+                </div>
+                <div id="info"></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="colunas">
+            <div><a class="logo selo" href="#inicio"><img src="assets/images/logo/logo2-completa.png"
+                        alt="Centro Estético de Beleza"></a>
+                <p>Cabelos e sobrancelhas em Janaúba, com Marlene Martins.</p>
+            </div>
+            <div>
+                <h3>Navegue</h3><a href="#inicio">Início</a><a href="#planejar">Planeje seu corte</a><a
+                    href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a>
+            </div>
+            <div id="rodapeServicos"></div>
+            <div>
+                <h3>Fale conosco</h3><a data-wa="Olá!">WhatsApp</a><a data-ig>Instagram</a>
+            </div>
+        </div><small>© <span id="ano"></span> Centro Estético de Beleza Marlene Martins. Todos os direitos
+            reservados.</small>
+    </footer>
+    <a class="flutua btn" data-wa="Olá! Vim pelo site.">WhatsApp</a>
+    <script src="js/main.js"></script>
+    <script src="js/planejador-corte.js"></script>
+    <script src="js/galeria.js"></script>
+</body>
+
+</html>
